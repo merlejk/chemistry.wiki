@@ -1,1 +1,1 @@
-Welcome to the jkmerle.github.io wiki!
+Welcome to the chemistry wiki!
